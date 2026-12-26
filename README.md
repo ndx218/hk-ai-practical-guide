@@ -36,3 +36,8 @@
 標價只反映核對當日網頁顯示，未驗證即時供應或實際付款。先核對官方使用資格，並確認當前金額、收費週期同退款條款。第三方付款無法改變官方地區政策。
 
 發現錯誤或舊價，可以開 GitHub Issue 並連同公開來源提交。請遮走電郵、訂單編號同其他個人資料。
+
+## 延伸閱讀與完整指南
+
+- [ChatGPT Plus、ChatGPT Pro、Claude Pro 與 Claude Max 5x 方案對比（2026 香港版）](https://plushk-supa.com/guides/plan-comparison)
+- [香港 AI 實戰教學與資助資訊](https://plushk-supa.com/learn/index.html)
